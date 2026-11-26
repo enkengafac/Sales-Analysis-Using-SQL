@@ -47,3 +47,5 @@ SELECT
 FROM RankedCategories
 WHERE sales_rank <= 3
 ORDER BY sales_month, sales_rank;
+
+## Analyzed sales and customer behavior using advanced SQL techniques including CTEs, window functions, aggregations, ranking, and customer segmentation. Generated business insights on top-performing products, revenue trends, and customer lifetime value to support data-driven decision making.
